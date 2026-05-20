@@ -1,0 +1,18 @@
+AquaFlow Snap Spec Sheet
+ClearTap Labs
+
+Product type: Kitchen faucet aerator replacement unit
+Model: AFS-24
+Primary function: Smooth stream pattern and reduce splash during everyday sink use
+Compatibility: Designed for compatible faucets with removable aerators
+Connection: Threaded faucet-tip connection with gasket and adapter kit
+Included adapters: Common internal and external thread adapter set
+Materials: Brushed stainless face, acetal flow insert, silicone gasket
+Finish: Satin steel with soft graphite inner ring
+Dimensions: 24 mm diameter x 38 mm length
+Power: None
+Installation: Remove old aerator, match adapter, hand-tighten, rinse
+Maintenance: Rinse removable screen when flow slows or sediment appears
+Retail package: Single unit, gasket set, adapter guide, quick-start card
+
+Note: AquaFlow Snap and ClearTap Labs are fictional portfolio-demo brand assets.
